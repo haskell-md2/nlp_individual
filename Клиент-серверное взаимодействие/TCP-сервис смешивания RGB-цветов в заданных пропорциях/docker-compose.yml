@@ -1,0 +1,18 @@
+services:
+  server:
+    build: .
+    image: rgb-mixer
+    container_name: rgb-server
+    command: server
+    network_mode: host  
+    stdin_open: true        
+    restart: unless-stopped
+
+  client:
+    image: rgb-mixer
+    container_name: rgb-client
+    command: client
+    network_mode: host
+    stdin_open: true
+    tty: true
+    profiles: ["client"]

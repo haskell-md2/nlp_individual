@@ -1,0 +1,1 @@
+docker run --name mojo-server -p 8080:8080 mojo-http-task

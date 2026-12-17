@@ -1,0 +1,1 @@
+docker compose --profile client run --rm -it client

@@ -1,0 +1,18 @@
+services:
+  server:
+    build: .
+    image: turn-service
+    container_name: turn-server
+    command: server
+    network_mode: host
+    stdin_open: true
+    restart: unless-stopped
+
+  client:
+    image: turn-service
+    container_name: turn-client
+    command: client
+    network_mode: host
+    stdin_open: true
+    tty: true
+    profiles: ["client"]
