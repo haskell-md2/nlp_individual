@@ -1,6 +1,0 @@
-OLD_STATE | NEW_STATE | COUNT
------------------------------
-IDLE      | RUNNING   |     6
-RUNNING   | IDLE      |     2
-ERROR     | IDLE      |     1
-IDLE      | ERROR     |     1
