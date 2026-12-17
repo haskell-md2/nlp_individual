@@ -1,0 +1,5 @@
+timestamp,level,message
+2025-03-15T10:30:00Z,INFO,"Server started, listening on port 8080"
+2025-03-15T10:30:05Z,DEBUG,"Connection from 192.168.1.10"
+2025-03-15T10:30:10Z,ERROR,"Failed to process request: ""timeout"", retrying"
+"2025-03-15 10:30:15",WARNING,"Disk usage at 85%, ""cleanup"" recommended"
