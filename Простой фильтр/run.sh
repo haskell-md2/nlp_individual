@@ -1,1 +1,0 @@
-printf 'hello\nWorld\nlua 5.4\n' | docker run --rm -i lua-upper-filter
