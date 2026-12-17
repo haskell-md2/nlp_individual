@@ -1,0 +1,1 @@
+docker build -t lisp-merge . && docker run --rm -v "$PWD:/data" lisp-merge "sbcl --script /app/main.lisp < /data/input.txt > /data/output.txt"
